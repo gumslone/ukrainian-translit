@@ -1,19 +1,31 @@
 # Ukrainian Translit keyboard layout
 
 Type Ukrainian Cyrillic on the keys where the matching Latin letters are
-(`a` → а, `w` → в). This is a port of a macOS "Ukrainian Translit" layout to
-Ubuntu and Windows, with ґ added.
+(`a` → а, `w` → в). The repository holds a macOS "Ukrainian Translit" layout
+with ґ added, and ports of it to Ubuntu and Windows.
 
 | Platform | Folder | Status |
 |---|---|---|
+| macOS | [`macos-uatranslit`](macos-uatranslit) | The source layout; the added ґ keys are not yet tried by typing |
 | Ubuntu | [`ubuntu-uatranslit`](ubuntu-uatranslit) | Compiles with XQuartz `xkbcomp` on macOS; not yet tried on Ubuntu |
 | Windows | [`windows-uatranslit`](windows-uatranslit) | Layout source only; not yet built or tried on Windows |
 
-## Ubuntu
+## Download
 
 ```bash
 git clone https://github.com/gumslone/ukrainian-translit.git
 ```
+
+## macOS
+
+```bash
+cp -R ukrainian-translit/macos-uatranslit/ukrainian_translit.bundle ~/Library/"Keyboard Layouts"/
+```
+
+Log out and back in, then open **System Settings → Keyboard**, edit the input
+sources and add **Ukrainian Translit** (listed under Ukrainian).
+
+## Ubuntu
 
 ```bash
 bash ukrainian-translit/ubuntu-uatranslit/install.sh
@@ -38,7 +50,8 @@ generated setup program. Step-by-step instructions are in
 
 ## Typing
 
-Right Alt (AltGr) works like Option on the Mac.
+On Ubuntu and Windows, Right Alt (AltGr) works like Option on the Mac. On the
+Mac, use Option where the table says AltGr.
 
 | Keys | Types |
 |---|---|
@@ -55,13 +68,14 @@ With Caps Lock on, Shift types a lowercase letter.
 
 ## Regenerating
 
-Each folder has a `convert.py` that reads a macOS `.keylayout` file, which is
-not included in this repository. Run it with `python3`:
+The Ubuntu and Windows folders each have a `convert.py` that builds their files
+from the macOS layout. After changing the layout, run these from the repository
+root:
 
 ```bash
-python3 ubuntu-uatranslit/convert.py "Ukrainian Translit.keylayout" ubuntu-uatranslit
+python3 ubuntu-uatranslit/convert.py "macos-uatranslit/ukrainian_translit.bundle/Contents/Resources/Ukrainian Translit.keylayout" ubuntu-uatranslit
 ```
 
 ```bash
-python3 windows-uatranslit/convert.py "Ukrainian Translit.keylayout" windows-uatranslit/uatransl.klc
+python3 windows-uatranslit/convert.py "macos-uatranslit/ukrainian_translit.bundle/Contents/Resources/Ukrainian Translit.keylayout" windows-uatranslit/uatransl.klc
 ```
