@@ -1,0 +1,56 @@
+// Generated from the macOS layout 'Ukrainian Translit'
+default partial alphanumeric_keys
+xkb_symbols "basic" {
+    name[Group1] = "Ukrainian (Mac Translit)";
+
+    key <TLDE> { type[Group1] = "FOUR_LEVEL", symbols[Group1] = [ dead_circumflex, U00B0, U201E, U201C ] };
+    key <AE01> { type[Group1] = "FOUR_LEVEL", symbols[Group1] = [ U0031, U0021, U00A1, U00AC ] };
+    key <AE02> { type[Group1] = "FOUR_LEVEL", symbols[Group1] = [ U0032, U0022, U201C, U201D ] };
+    key <AE03> { type[Group1] = "FOUR_LEVEL", symbols[Group1] = [ U0033, U00A7, U00B6, U0023 ] };
+    key <AE04> { type[Group1] = "FOUR_LEVEL", symbols[Group1] = [ U0034, U0024, U00A2, U00A3 ] };
+    key <AE05> { type[Group1] = "FOUR_LEVEL", symbols[Group1] = [ U0035, U0025, U005B, UFB01 ] };
+    key <AE06> { type[Group1] = "FOUR_LEVEL", symbols[Group1] = [ U0036, U0026, U005D, dead_circumflex ] };
+    key <AE07> { type[Group1] = "FOUR_LEVEL", symbols[Group1] = [ U0037, U002F, U007C, U005C ] };
+    key <AE08> { type[Group1] = "FOUR_LEVEL", symbols[Group1] = [ U0038, U0028, U007B, U02DC ] };
+    key <AE09> { type[Group1] = "FOUR_LEVEL", symbols[Group1] = [ U0039, U0029, U007D, U00B7 ] };
+    key <AE10> { type[Group1] = "FOUR_LEVEL", symbols[Group1] = [ U0030, U003D, U2260, U00AF ] };
+    key <AE11> { type[Group1] = "FOUR_LEVEL_PLUS_LOCK", symbols[Group1] = [ Ukrainian_yi, U003F, U00BF, U02D9, Ukrainian_YI ] };
+    key <AE12> { type[Group1] = "FOUR_LEVEL", symbols[Group1] = [ dead_acute, dead_grave, U0027, U02DA ] };
+    key <AD01> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_ya, Cyrillic_YA, U00AB, U00BB ] };
+    key <AD02> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_ve, Cyrillic_VE, U2211, U201E ] };
+    key <AD03> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_ie, Cyrillic_IE, Cyrillic_io, Cyrillic_IO ] };
+    key <AD04> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_er, Cyrillic_ER, U00AE, U00B8 ] };
+    key <AD05> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_te, Cyrillic_TE, U2020, U02DD ] };
+    key <AD06> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_ze, Cyrillic_ZE, U03A9, U02C7 ] };
+    key <AD07> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_u, Cyrillic_U, dead_diaeresis, U00C1 ] };
+    key <AD08> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Ukrainian_i, Ukrainian_I, U2044, U00DB ] };
+    key <AD09> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_o, Cyrillic_O, U00F8, U00D8 ] };
+    key <AD10> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_pe, Cyrillic_PE, U03C0, U220F ] };
+    key <AD11> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_yu, Cyrillic_YU, U2022, U00B0 ] };
+    key <AD12> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_sha, Cyrillic_SHA, U00B1, NoSymbol ] };
+    key <AC01> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_a, Cyrillic_A, U00E5, U00C5 ] };
+    key <AC02> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_es, Cyrillic_ES, U201A, U00CD ] };
+    key <AC03> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_de, Cyrillic_DE, U2202, U2122 ] };
+    key <AC04> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_ef, Cyrillic_EF, U0192, U00CF ] };
+    key <AC05> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_ghe, Cyrillic_GHE, Ukrainian_ghe_with_upturn, Ukrainian_GHE_WITH_UPTURN ] };
+    key <AC06> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_ha, Cyrillic_HA, U00AA, U00D3 ] };
+    key <AC07> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_shorti, Cyrillic_SHORTI, U00BA, U0131 ] };
+    key <AC08> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_ka, Cyrillic_KA, U2206, U02C6 ] };
+    key <AC09> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_el, Cyrillic_EL, U0040, UFB02 ] };
+    key <AC10> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_softsign, Cyrillic_SOFTSIGN, U0153, U0152 ] };
+    key <AC11> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Ukrainian_ie, Ukrainian_IE, Cyrillic_e, Cyrillic_E ] };
+    key <BKSL> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_shcha, Cyrillic_SHCHA, U2018, U2019 ] };
+    key <LSGT> { type[Group1] = "FOUR_LEVEL", symbols[Group1] = [ U003C, U003E, U2264, U2265 ] };
+    key <AB01> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_i, Cyrillic_I, Cyrillic_yeru, Cyrillic_YERU ] };
+    key <AB02> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_zhe, Cyrillic_ZHE, U2248, U00D9 ] };
+    key <AB03> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_tse, Cyrillic_TSE, U00E7, U00C7 ] };
+    key <AB04> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_che, Cyrillic_CHE, U221A, U25CA ] };
+    key <AB05> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_be, Cyrillic_BE, U222B, U2039 ] };
+    key <AB06> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_en, Cyrillic_EN, dead_tilde, U203A ] };
+    key <AB07> { type[Group1] = "FOUR_LEVEL_SEMIALPHABETIC", symbols[Group1] = [ Cyrillic_em, Cyrillic_EM, U00B5, U02D8 ] };
+    key <AB08> { type[Group1] = "FOUR_LEVEL", symbols[Group1] = [ U002C, U003B, U221E, U02DB ] };
+    key <AB09> { type[Group1] = "FOUR_LEVEL", symbols[Group1] = [ U002E, U003A, U2026, U00F7 ] };
+    key <AB10> { type[Group1] = "FOUR_LEVEL", symbols[Group1] = [ U002D, U005F, U2013, U2014 ] };
+
+    include "level3(ralt_switch)"
+};
